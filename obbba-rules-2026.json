@@ -1,0 +1,35 @@
+{
+  "law": "One, Big, Beautiful Bill Act (Public Law 119-21)",
+  "taxYears": [
+    2025,
+    2026,
+    2027,
+    2028
+  ],
+  "autoLoanInterestDeduction": {
+    "form": "IRS Schedule 1-A / Form 1098-VLI",
+    "annualCapUsd": 10000,
+    "aboveTheLine": true,
+    "usFinalAssemblyVinPrefixes": [
+      "1",
+      "4",
+      "5"
+    ],
+    "maxGvwrLbs": 14000,
+    "newPersonalUseOnly": true,
+    "magiPhaseOutStart": {
+      "single": 100000,
+      "marriedFilingJointly": 200000
+    },
+    "phaseOutReduction": "200 USD reduction per 1,000 USD (or fraction thereof) above MAGI threshold"
+  },
+  "section179HeavyVehicle": {
+    "form": "IRS Form 4562",
+    "minGvwrLbs": 6001,
+    "heavySuvCapUsd": {
+      "2025": 31300,
+      "2026": 32000
+    },
+    "pickup6ftPlusBed": "Uncapped up to total Section 179 annual business limit"
+  }
+}

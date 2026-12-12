@@ -1,0 +1,1196 @@
+[
+  {
+    "slug": "2026-ford-f-150",
+    "year": 2026,
+    "make": "Ford",
+    "model": "F-150",
+    "category": "Pickup Truck",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 56500,
+    "typicalLoanUsd": 48000,
+    "vinPrefixHint": "Ford F-150 VINs begin with \"1\" (1FT). Check the 11th VIN character: \"F\" = Dearborn, MI and \"K\" = Claycomo (Kansas City), MO.",
+    "plants": [
+      {
+        "location": "Dearborn, Michigan",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "F",
+        "notes": "Dearborn Truck Plant (Rouge Complex): gas, PowerBoost Hybrid, and Lightning trims."
+      },
+      {
+        "location": "Claycomo, Missouri",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "K",
+        "notes": "Kansas City Assembly Plant: high-volume F-150 trims."
+      }
+    ]
+  },
+  {
+    "slug": "2026-toyota-rav4",
+    "year": 2026,
+    "make": "Toyota",
+    "model": "RAV4",
+    "category": "Compact SUV",
+    "assemblyStatus": "mixed_vin_required",
+    "avgMsrpUsd": 36800,
+    "typicalLoanUsd": 31500,
+    "vinPrefixHint": "Look at the 1st character of your RAV4 VIN: \"4\" or \"5\" (e.g., 4T1 / 4T3) indicates U.S. assembly in Kentucky/Indiana and qualifies. VINs starting with \"2\" (Canada) or \"J\" (Japan) do NOT qualify.",
+    "plants": [
+      {
+        "location": "Georgetown, Kentucky",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "4",
+        "vinPlantCode11": "U",
+        "notes": "Toyota Motor Manufacturing Kentucky (TMMK): select RAV4 Hybrid units."
+      },
+      {
+        "location": "Woodstock / Cambridge, Ontario",
+        "country": "Canada",
+        "qualifies": false,
+        "vinFirstChars": "2",
+        "vinPlantCode11": "C / W",
+        "notes": "Toyota Motor Manufacturing Canada: does NOT qualify under IRS U.S. final assembly rule."
+      },
+      {
+        "location": "Toyota City / Obu, Aichi",
+        "country": "Japan",
+        "qualifies": false,
+        "vinFirstChars": "J",
+        "vinPlantCode11": "D / 0–9",
+        "notes": "Japanese plants (especially RAV4 Prime / Plug-in Hybrid): does NOT qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-honda-cr-v",
+    "year": 2026,
+    "make": "Honda",
+    "model": "CR-V",
+    "category": "Compact SUV",
+    "assemblyStatus": "mixed_vin_required",
+    "avgMsrpUsd": 36500,
+    "typicalLoanUsd": 31000,
+    "vinPrefixHint": "U.S.-built CR-Vs start with \"5\" or \"7\" (e.g., 5J6 / 7FA) and have 11th character \"L\" (Ohio) or \"E\" (Indiana). VINs starting with \"2\" (11th character \"H\") were built in Canada and do NOT qualify.",
+    "plants": [
+      {
+        "location": "East Liberty, Ohio",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5 / 7",
+        "vinPlantCode11": "L",
+        "notes": "East Liberty Auto Plant: qualifies for Schedule 1-A deduction."
+      },
+      {
+        "location": "Greensburg, Indiana",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5 / 7",
+        "vinPlantCode11": "E",
+        "notes": "Honda Manufacturing of Indiana: qualifies for Schedule 1-A deduction."
+      },
+      {
+        "location": "Alliston, Ontario",
+        "country": "Canada",
+        "qualifies": false,
+        "vinFirstChars": "2",
+        "vinPlantCode11": "H",
+        "notes": "Honda of Canada Mfg.: ineligible because final assembly is outside the U.S."
+      }
+    ]
+  },
+  {
+    "slug": "2026-chevrolet-silverado-1500",
+    "year": 2026,
+    "make": "Chevrolet",
+    "model": "Silverado 1500",
+    "category": "Pickup Truck",
+    "assemblyStatus": "mixed_vin_required",
+    "avgMsrpUsd": 54000,
+    "typicalLoanUsd": 46000,
+    "vinPrefixHint": "Silverado VINs starting with \"1\" (1GC) are assembled in the USA and qualify. VINs starting with \"2\" (Canada) or \"3\" (Mexico) do NOT qualify.",
+    "plants": [
+      {
+        "location": "Fort Wayne, Indiana",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "Z",
+        "notes": "GM Fort Wayne Assembly: qualifies for IRS Schedule 1-A deduction."
+      },
+      {
+        "location": "Silao, Guanajuato",
+        "country": "Mexico",
+        "qualifies": false,
+        "vinFirstChars": "3",
+        "vinPlantCode11": "G",
+        "notes": "GM Silao Assembly: ineligible (assembled in Mexico)."
+      },
+      {
+        "location": "Oshawa, Ontario",
+        "country": "Canada",
+        "qualifies": false,
+        "vinFirstChars": "2",
+        "vinPlantCode11": "1 / 9",
+        "notes": "GM Oshawa Assembly: ineligible (assembled in Canada)."
+      }
+    ]
+  },
+  {
+    "slug": "2026-tesla-model-y",
+    "year": 2026,
+    "make": "Tesla",
+    "model": "Model Y",
+    "category": "Electric SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 48990,
+    "typicalLoanUsd": 42000,
+    "vinPrefixHint": "U.S.-built Model Y VINs start with \"7\" (7SA). Check the 11th character: \"F\" = Fremont, CA and \"A\" = Austin, TX.",
+    "plants": [
+      {
+        "location": "Austin, Texas",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "7",
+        "vinPlantCode11": "A",
+        "notes": "Tesla Gigafactory Texas: qualifies."
+      },
+      {
+        "location": "Fremont, California",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "7",
+        "vinPlantCode11": "F",
+        "notes": "Tesla Fremont Factory: qualifies."
+      }
+    ]
+  },
+  {
+    "slug": "2026-tesla-model-3",
+    "year": 2026,
+    "make": "Tesla",
+    "model": "Model 3",
+    "category": "Electric Sedan",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 43990,
+    "typicalLoanUsd": 37500,
+    "vinPrefixHint": "U.S. Model 3 VINs start with \"5YJ\" and carry \"F\" in the 11th position for Fremont, CA.",
+    "plants": [
+      {
+        "location": "Fremont, California",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "F",
+        "notes": "Tesla Fremont Factory: all U.S.-market Model 3 trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-toyota-camry",
+    "year": 2026,
+    "make": "Toyota",
+    "model": "Camry",
+    "category": "Midsize Sedan",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 32500,
+    "typicalLoanUsd": 27500,
+    "vinPrefixHint": "Kentucky-built Camry VINs begin with \"4T1\" and have \"U\" as the 11th plant code. Rare Japan-sourced units start with \"J\".",
+    "plants": [
+      {
+        "location": "Georgetown, Kentucky",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "4",
+        "vinPlantCode11": "U",
+        "notes": "Toyota Motor Manufacturing Kentucky: primary U.S. Camry hub."
+      }
+    ]
+  },
+  {
+    "slug": "2026-honda-accord",
+    "year": 2026,
+    "make": "Honda",
+    "model": "Accord",
+    "category": "Midsize Sedan",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 33200,
+    "typicalLoanUsd": 28000,
+    "vinPrefixHint": "Accord VINs begin with \"1HG\" and show \"A\" as the 11th character for Marysville, Ohio.",
+    "plants": [
+      {
+        "location": "Marysville, Ohio",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "A",
+        "notes": "Honda Marysville Auto Plant: all U.S. Accord gas and hybrid trims."
+      }
+    ]
+  },
+  {
+    "slug": "2026-honda-civic",
+    "year": 2026,
+    "make": "Honda",
+    "model": "Civic",
+    "category": "Compact Sedan",
+    "assemblyStatus": "mixed_vin_required",
+    "avgMsrpUsd": 27900,
+    "typicalLoanUsd": 24000,
+    "vinPrefixHint": "Civic Hatchback VINs starting with \"19X\" (11th digit \"E\" = Greensburg, IN) qualify. Sedan VINs starting with \"2HG\" (Canada) do NOT qualify.",
+    "plants": [
+      {
+        "location": "Greensburg, Indiana",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "E",
+        "notes": "Honda Manufacturing of Indiana: Civic Hatchback (gas & hybrid) qualifies."
+      },
+      {
+        "location": "Alliston, Ontario",
+        "country": "Canada",
+        "qualifies": false,
+        "vinFirstChars": "2",
+        "vinPlantCode11": "H",
+        "notes": "Honda of Canada Mfg.: Civic Sedan does NOT qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-ram-1500",
+    "year": 2026,
+    "make": "Ram",
+    "model": "1500",
+    "category": "Pickup Truck",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 55800,
+    "typicalLoanUsd": 47500,
+    "vinPrefixHint": "Sterling Heights Ram 1500 VINs start with \"1C6\" and carry \"N\" in the 11th VIN position.",
+    "plants": [
+      {
+        "location": "Sterling Heights, Michigan",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "N",
+        "notes": "Sterling Heights Assembly Plant: qualifies (under 14,000 lbs GVWR)."
+      }
+    ]
+  },
+  {
+    "slug": "2026-gmc-sierra-1500",
+    "year": 2026,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "category": "Pickup Truck",
+    "assemblyStatus": "mixed_vin_required",
+    "avgMsrpUsd": 59500,
+    "typicalLoanUsd": 50500,
+    "vinPrefixHint": "Only GMC Sierra VINs starting with \"1\" (1GT) are U.S.-built. VINs starting with \"3\" (3GT) were built in Silao, Mexico and are ineligible.",
+    "plants": [
+      {
+        "location": "Fort Wayne, Indiana",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "Z",
+        "notes": "GM Fort Wayne Assembly: qualifies."
+      },
+      {
+        "location": "Silao, Guanajuato",
+        "country": "Mexico",
+        "qualifies": false,
+        "vinFirstChars": "3",
+        "vinPlantCode11": "G",
+        "notes": "GM Silao Assembly: does NOT qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-jeep-grand-cherokee",
+    "year": 2026,
+    "make": "Jeep",
+    "model": "Grand Cherokee",
+    "category": "Midsize SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 48500,
+    "typicalLoanUsd": 41000,
+    "vinPrefixHint": "Grand Cherokee VINs start with \"1C4\": 11th character \"C\" (Jefferson North) or \"8\" (Mack Assembly) both confirm Detroit, MI.",
+    "plants": [
+      {
+        "location": "Detroit, Michigan",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "C / 8",
+        "notes": "Detroit Assembly Complex (Mack & Jefferson North): all trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-subaru-outback",
+    "year": 2026,
+    "make": "Subaru",
+    "model": "Outback",
+    "category": "Midsize SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 36900,
+    "typicalLoanUsd": 31500,
+    "vinPrefixHint": "Indiana-assembled Outbacks start with \"4S4\" (11th digit \"3\" for SIA Lafayette). Always verify via NHTSA in case of model-year plant shifts.",
+    "plants": [
+      {
+        "location": "Lafayette, Indiana",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "4",
+        "vinPlantCode11": "3",
+        "notes": "Subaru of Indiana Automotive (SIA): qualifies."
+      }
+    ]
+  },
+  {
+    "slug": "2026-hyundai-tucson",
+    "year": 2026,
+    "make": "Hyundai",
+    "model": "Tucson",
+    "category": "Compact SUV",
+    "assemblyStatus": "mixed_vin_required",
+    "avgMsrpUsd": 34200,
+    "typicalLoanUsd": 29000,
+    "vinPrefixHint": "Alabama-built Tucson VINs begin with \"5NM\". Imported Korean units begin with \"KM8\" and do NOT qualify.",
+    "plants": [
+      {
+        "location": "Montgomery, Alabama",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "H",
+        "notes": "Hyundai Motor Manufacturing Alabama (HMMA): primarily gas trims qualify."
+      },
+      {
+        "location": "Ulsan",
+        "country": "South Korea",
+        "qualifies": false,
+        "vinFirstChars": "K",
+        "vinPlantCode11": "U",
+        "notes": "Ulsan Plant (Hybrid / PHEV & select gas units): does NOT qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-kia-telluride",
+    "year": 2026,
+    "make": "Kia",
+    "model": "Telluride",
+    "category": "Midsize SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 44500,
+    "typicalLoanUsd": 38000,
+    "vinPrefixHint": "All Telluride VINs start with \"5XY\" and carry \"G\" in the 11th character for West Point, Georgia.",
+    "plants": [
+      {
+        "location": "West Point, Georgia",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "G",
+        "notes": "Kia Georgia (KMMG): exclusive global plant; all trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-nissan-rogue",
+    "year": 2026,
+    "make": "Nissan",
+    "model": "Rogue",
+    "category": "Compact SUV",
+    "assemblyStatus": "mixed_vin_required",
+    "avgMsrpUsd": 34800,
+    "typicalLoanUsd": 29500,
+    "vinPrefixHint": "Smyrna, TN Rogues start with \"5N1\". Japanese imports start with \"JN8\" and do NOT qualify.",
+    "plants": [
+      {
+        "location": "Smyrna, Tennessee",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "C",
+        "notes": "Nissan Smyrna Vehicle Assembly Plant: qualifies."
+      },
+      {
+        "location": "Kanda, Fukuoka (Kyushu)",
+        "country": "Japan",
+        "qualifies": false,
+        "vinFirstChars": "J",
+        "vinPlantCode11": "W",
+        "notes": "Nissan Motor Kyushu: does NOT qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-ford-explorer",
+    "year": 2026,
+    "make": "Ford",
+    "model": "Explorer",
+    "category": "Midsize SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 46200,
+    "typicalLoanUsd": 39000,
+    "vinPrefixHint": "Explorer VINs start with \"1FM\" and carry \"G\" in the 11th character for Chicago, Illinois.",
+    "plants": [
+      {
+        "location": "Chicago, Illinois",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "G",
+        "notes": "Ford Chicago Assembly Plant: all trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-toyota-highlander",
+    "year": 2026,
+    "make": "Toyota",
+    "model": "Highlander",
+    "category": "Midsize SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 46800,
+    "typicalLoanUsd": 39500,
+    "vinPrefixHint": "Princeton, IN Highlander VINs begin with \"5TD\" and use \"S\" as the 11th character.",
+    "plants": [
+      {
+        "location": "Princeton, Indiana",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "S",
+        "notes": "Toyota Motor Manufacturing Indiana (TMMI): all U.S. trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-bmw-x5",
+    "year": 2026,
+    "make": "BMW",
+    "model": "X5",
+    "category": "Luxury SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 72500,
+    "typicalLoanUsd": 60000,
+    "vinPrefixHint": "Spartanburg BMW X5 VINs start with \"5UX\" and carry \"9\" or \"L\" at position 11.",
+    "plants": [
+      {
+        "location": "Spartanburg, South Carolina",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "9 / L",
+        "notes": "BMW Plant Spartanburg: qualifies on vehicle assembly; check MAGI phase-out."
+      }
+    ]
+  },
+  {
+    "slug": "2026-chevrolet-equinox",
+    "year": 2026,
+    "make": "Chevrolet",
+    "model": "Equinox",
+    "category": "Compact SUV",
+    "assemblyStatus": "mostly_imported",
+    "avgMsrpUsd": 32900,
+    "typicalLoanUsd": 28000,
+    "vinPrefixHint": "Check the 1st character of your VIN: \"3\" (3GN) confirms Mexico final assembly, which is ineligible under IRS Schedule 1-A rules.",
+    "plants": [
+      {
+        "location": "San Luis Potosi / Ramos Arizpe",
+        "country": "Mexico",
+        "qualifies": false,
+        "vinFirstChars": "3",
+        "vinPlantCode11": "L / S",
+        "notes": "GM Mexico Assembly: does NOT meet IRS U.S. final assembly requirement."
+      }
+    ]
+  },
+  {
+    "slug": "2026-toyota-tacoma",
+    "year": 2026,
+    "make": "Toyota",
+    "model": "Tacoma",
+    "category": "Pickup Truck",
+    "assemblyStatus": "mixed_vin_required",
+    "avgMsrpUsd": 44500,
+    "typicalLoanUsd": 38000,
+    "vinPrefixHint": "Tacoma VINs starting with \"3\" (3TM / 3TY) were built in Mexico and do NOT qualify. Only units with a VIN starting with \"5\" confirmed via NHTSA as Texas-assembled qualify.",
+    "plants": [
+      {
+        "location": "Tijuana / Guanajuato",
+        "country": "Mexico",
+        "qualifies": false,
+        "vinFirstChars": "3",
+        "vinPlantCode11": "M / T",
+        "notes": "Toyota Motor Manufacturing Mexico: primary Tacoma plants; does NOT qualify."
+      },
+      {
+        "location": "San Antonio, Texas",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "X",
+        "notes": "TMMTX San Antonio: qualifies ONLY if NHTSA confirms U.S. final assembly."
+      }
+    ]
+  },
+  {
+    "slug": "2026-toyota-tundra",
+    "year": 2026,
+    "make": "Toyota",
+    "model": "Tundra",
+    "category": "Pickup Truck",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 57500,
+    "typicalLoanUsd": 49000,
+    "vinPrefixHint": "All U.S. Tundra VINs begin with \"5TF\" and carry \"X\" as the 11th character for San Antonio, Texas.",
+    "plants": [
+      {
+        "location": "San Antonio, Texas",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "X",
+        "notes": "Toyota Motor Manufacturing Texas (TMMTX): all gas and i-FORCE MAX trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-toyota-sienna",
+    "year": 2026,
+    "make": "Toyota",
+    "model": "Sienna",
+    "category": "Minivan",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 46500,
+    "typicalLoanUsd": 39500,
+    "vinPrefixHint": "All Sienna VINs start with \"5TD\" with 11th plant digit \"S\" (Princeton, Indiana).",
+    "plants": [
+      {
+        "location": "Princeton, Indiana",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "S",
+        "notes": "Toyota Motor Manufacturing Indiana: all trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-toyota-grand-highlander",
+    "year": 2026,
+    "make": "Toyota",
+    "model": "Grand Highlander",
+    "category": "Midsize SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 51500,
+    "typicalLoanUsd": 44000,
+    "vinPrefixHint": "Grand Highlander VINs start with \"5TD\" and carry \"S\" in the 11th position.",
+    "plants": [
+      {
+        "location": "Princeton, Indiana",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "S",
+        "notes": "Toyota Motor Manufacturing Indiana: all trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-toyota-corolla",
+    "year": 2026,
+    "make": "Toyota",
+    "model": "Corolla",
+    "category": "Compact Sedan",
+    "assemblyStatus": "mixed_vin_required",
+    "avgMsrpUsd": 25200,
+    "typicalLoanUsd": 21500,
+    "vinPrefixHint": "Mississippi-built Corolla VINs start with \"5YF\" (qualifies). VINs starting with \"JT\" were built in Japan and do NOT qualify.",
+    "plants": [
+      {
+        "location": "Blue Springs, Mississippi",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "P",
+        "notes": "Toyota Motor Manufacturing Mississippi (TMMMS): gas sedans qualify."
+      },
+      {
+        "location": "Takaoka / Tsutsumi, Aichi",
+        "country": "Japan",
+        "qualifies": false,
+        "vinFirstChars": "J",
+        "vinPlantCode11": "3 / J",
+        "notes": "Japanese plants (Corolla Hatchback & many Hybrids): does NOT qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-honda-pilot",
+    "year": 2026,
+    "make": "Honda",
+    "model": "Pilot",
+    "category": "Midsize SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 48500,
+    "typicalLoanUsd": 41000,
+    "vinPrefixHint": "Honda Pilot VINs begin with \"5FN\" and show \"B\" as the 11th character for Lincoln, Alabama.",
+    "plants": [
+      {
+        "location": "Lincoln, Alabama",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "B",
+        "notes": "Honda Alabama Auto Plant: all Pilot trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-honda-odyssey",
+    "year": 2026,
+    "make": "Honda",
+    "model": "Odyssey",
+    "category": "Minivan",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 46200,
+    "typicalLoanUsd": 39000,
+    "vinPrefixHint": "Odyssey VINs start with \"5FN\" with 11th plant code \"B\" (Lincoln, AL).",
+    "plants": [
+      {
+        "location": "Lincoln, Alabama",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "B",
+        "notes": "Honda Alabama Auto Plant: all Odyssey trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-honda-passport",
+    "year": 2026,
+    "make": "Honda",
+    "model": "Passport",
+    "category": "Midsize SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 47200,
+    "typicalLoanUsd": 40000,
+    "vinPrefixHint": "Passport VINs start with \"5FN\" and show \"B\" at position 11.",
+    "plants": [
+      {
+        "location": "Lincoln, Alabama",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "B",
+        "notes": "Honda Alabama Auto Plant: qualifies."
+      }
+    ]
+  },
+  {
+    "slug": "2026-ford-bronco",
+    "year": 2026,
+    "make": "Ford",
+    "model": "Bronco",
+    "category": "Midsize SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 51000,
+    "typicalLoanUsd": 43500,
+    "vinPrefixHint": "Full-size Bronco VINs begin with \"1FM\" and carry \"L\" at character 11 (Wayne, MI).",
+    "plants": [
+      {
+        "location": "Wayne, Michigan",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "L",
+        "notes": "Ford Michigan Assembly Plant: all full-size Bronco trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-ford-bronco-sport",
+    "year": 2026,
+    "make": "Ford",
+    "model": "Bronco Sport",
+    "category": "Compact SUV",
+    "assemblyStatus": "mostly_imported",
+    "avgMsrpUsd": 35500,
+    "typicalLoanUsd": 30000,
+    "vinPrefixHint": "Bronco Sport VINs start with \"3FM\" (\"3\" = Mexico), confirming ineligibility.",
+    "plants": [
+      {
+        "location": "Hermosillo, Sonora",
+        "country": "Mexico",
+        "qualifies": false,
+        "vinFirstChars": "3",
+        "vinPlantCode11": "R",
+        "notes": "Ford Hermosillo Assembly: does NOT qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-ford-maverick",
+    "year": 2026,
+    "make": "Ford",
+    "model": "Maverick",
+    "category": "Pickup Truck",
+    "assemblyStatus": "mostly_imported",
+    "avgMsrpUsd": 32500,
+    "typicalLoanUsd": 27500,
+    "vinPrefixHint": "All Maverick VINs start with \"3FT\" (\"3\" = Mexico) and are ineligible.",
+    "plants": [
+      {
+        "location": "Hermosillo, Sonora",
+        "country": "Mexico",
+        "qualifies": false,
+        "vinFirstChars": "3",
+        "vinPlantCode11": "R",
+        "notes": "Ford Hermosillo Assembly: does NOT qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-ford-mustang",
+    "year": 2026,
+    "make": "Ford",
+    "model": "Mustang",
+    "category": "Sports Car",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 44500,
+    "typicalLoanUsd": 38000,
+    "vinPrefixHint": "Gas Mustang VINs begin with \"1FA\" and carry \"5\" as the 11th character (Flat Rock, MI).",
+    "plants": [
+      {
+        "location": "Flat Rock, Michigan",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "5",
+        "notes": "Ford Flat Rock Assembly Plant: all ICE Mustang trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-ford-mustang-mach-e",
+    "year": 2026,
+    "make": "Ford",
+    "model": "Mustang Mach-E",
+    "category": "Electric SUV",
+    "assemblyStatus": "mostly_imported",
+    "avgMsrpUsd": 47500,
+    "typicalLoanUsd": 40000,
+    "vinPrefixHint": "Mustang Mach-E VINs start with \"3FM\" (\"3\" = Mexico), confirming ineligibility.",
+    "plants": [
+      {
+        "location": "Cuautitlán Izcalli",
+        "country": "Mexico",
+        "qualifies": false,
+        "vinFirstChars": "3",
+        "vinPlantCode11": "M",
+        "notes": "Ford Cuautitlán Assembly: does NOT qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-chevrolet-tahoe",
+    "year": 2026,
+    "make": "Chevrolet",
+    "model": "Tahoe",
+    "category": "Full-Size SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 69500,
+    "typicalLoanUsd": 58000,
+    "vinPrefixHint": "Tahoe VINs begin with \"1GN\" and carry \"R\" in the 11th character (Arlington, TX).",
+    "plants": [
+      {
+        "location": "Arlington, Texas",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "R",
+        "notes": "GM Arlington Assembly: all Tahoe trims qualify (GVWR under 14,000 lbs)."
+      }
+    ]
+  },
+  {
+    "slug": "2026-chevrolet-traverse",
+    "year": 2026,
+    "make": "Chevrolet",
+    "model": "Traverse",
+    "category": "Midsize SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 45800,
+    "typicalLoanUsd": 39000,
+    "vinPrefixHint": "Traverse VINs start with \"1GN\" and show \"J\" at character 11 (Lansing Delta Township, MI).",
+    "plants": [
+      {
+        "location": "Lansing, Michigan",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "J",
+        "notes": "GM Lansing Delta Township Assembly: all trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-chevrolet-colorado",
+    "year": 2026,
+    "make": "Chevrolet",
+    "model": "Colorado",
+    "category": "Pickup Truck",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 41800,
+    "typicalLoanUsd": 35500,
+    "vinPrefixHint": "Colorado VINs start with \"1GC\" and carry \"1\" in position 11 for Wentzville, Missouri.",
+    "plants": [
+      {
+        "location": "Wentzville, Missouri",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "1",
+        "notes": "GM Wentzville Assembly: all Colorado trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-hyundai-santa-fe",
+    "year": 2026,
+    "make": "Hyundai",
+    "model": "Santa Fe",
+    "category": "Midsize SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 42800,
+    "typicalLoanUsd": 36500,
+    "vinPrefixHint": "Montgomery-built Santa Fe VINs begin with \"5NM\" with 11th code \"H\".",
+    "plants": [
+      {
+        "location": "Montgomery, Alabama",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "H",
+        "notes": "Hyundai Motor Manufacturing Alabama (HMMA): gas and hybrid trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-hyundai-ioniq-5",
+    "year": 2026,
+    "make": "Hyundai",
+    "model": "Ioniq 5",
+    "category": "Electric SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 49500,
+    "typicalLoanUsd": 42000,
+    "vinPrefixHint": "Georgia Metaplant Ioniq 5 VINs begin with \"7\" (7YA). Avoid leftover Korean-built units starting with \"KM8\".",
+    "plants": [
+      {
+        "location": "Ellabell (Savannah), Georgia",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "7",
+        "vinPlantCode11": "Y",
+        "notes": "Hyundai Motor Group Metaplant America (HMGMA): qualifies."
+      }
+    ]
+  },
+  {
+    "slug": "2026-kia-sorento",
+    "year": 2026,
+    "make": "Kia",
+    "model": "Sorento",
+    "category": "Midsize SUV",
+    "assemblyStatus": "mixed_vin_required",
+    "avgMsrpUsd": 40500,
+    "typicalLoanUsd": 34500,
+    "vinPrefixHint": "Georgia-built Sorento VINs begin with \"5XY\" (qualifies). Korean Hybrid/PHEV VINs begin with \"KND\" (ineligible).",
+    "plants": [
+      {
+        "location": "West Point, Georgia",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "G",
+        "notes": "Kia Georgia (KMMG): gas Sorento trims qualify."
+      },
+      {
+        "location": "Hwaseong",
+        "country": "South Korea",
+        "qualifies": false,
+        "vinFirstChars": "K",
+        "vinPlantCode11": "5",
+        "notes": "Kia Hwaseong Plant (Hybrid/PHEV): does NOT qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-kia-sportage",
+    "year": 2026,
+    "make": "Kia",
+    "model": "Sportage",
+    "category": "Compact SUV",
+    "assemblyStatus": "mixed_vin_required",
+    "avgMsrpUsd": 34500,
+    "typicalLoanUsd": 29500,
+    "vinPrefixHint": "U.S.-built Sportage VINs start with \"5XY\" or \"7\". Imported units start with \"KND\" and do NOT qualify.",
+    "plants": [
+      {
+        "location": "West Point / Ellabell, Georgia",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5 / 7",
+        "vinPlantCode11": "G / Y",
+        "notes": "Kia Georgia & HMGMA: qualifies."
+      },
+      {
+        "location": "Gwangju",
+        "country": "South Korea",
+        "qualifies": false,
+        "vinFirstChars": "K",
+        "vinPlantCode11": "7",
+        "notes": "Kia Gwangju (PHEV / select imports): does NOT qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-kia-ev9",
+    "year": 2026,
+    "make": "Kia",
+    "model": "EV9",
+    "category": "Electric SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 64500,
+    "typicalLoanUsd": 54000,
+    "vinPrefixHint": "Georgia-built EV9 VINs begin with \"5XY\" (11th digit \"G\"). Avoid early Korean \"KND\" units.",
+    "plants": [
+      {
+        "location": "West Point, Georgia",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "G",
+        "notes": "Kia Georgia (KMMG): U.S.-assembled EV9 qualifies."
+      }
+    ]
+  },
+  {
+    "slug": "2026-subaru-forester",
+    "year": 2026,
+    "make": "Subaru",
+    "model": "Forester",
+    "category": "Compact SUV",
+    "assemblyStatus": "mixed_vin_required",
+    "avgMsrpUsd": 35800,
+    "typicalLoanUsd": 30500,
+    "vinPrefixHint": "Indiana-built 2026 Forester VINs start with \"4S4\" (qualifies). Older Japan-built Foresters start with \"JF2\" and do NOT qualify.",
+    "plants": [
+      {
+        "location": "Lafayette, Indiana",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "4",
+        "vinPlantCode11": "3",
+        "notes": "Subaru of Indiana Automotive (SIA): 2026 U.S.-built Foresters qualify."
+      },
+      {
+        "location": "Ota, Gunma",
+        "country": "Japan",
+        "qualifies": false,
+        "vinFirstChars": "J",
+        "vinPlantCode11": "H",
+        "notes": "Subaru Gunma Plant (prior/early imports): does NOT qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-subaru-crosstrek",
+    "year": 2026,
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "category": "Compact SUV",
+    "assemblyStatus": "mixed_vin_required",
+    "avgMsrpUsd": 31200,
+    "typicalLoanUsd": 26500,
+    "vinPrefixHint": "Indiana-built Crosstrek VINs begin with \"4S4\" (qualifies). Japan-built Base trims begin with \"JF2\" and do NOT qualify.",
+    "plants": [
+      {
+        "location": "Lafayette, Indiana",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "4",
+        "vinPlantCode11": "3",
+        "notes": "Subaru of Indiana Automotive (2.5L Sport, Limited, Wilderness): qualifies."
+      },
+      {
+        "location": "Ota, Gunma",
+        "country": "Japan",
+        "qualifies": false,
+        "vinFirstChars": "J",
+        "vinPlantCode11": "H",
+        "notes": "Subaru Gunma Plant (2.0L trims): does NOT qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-mazda-cx-50",
+    "year": 2026,
+    "make": "Mazda",
+    "model": "CX-50",
+    "category": "Compact SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 36500,
+    "typicalLoanUsd": 31000,
+    "vinPrefixHint": "All CX-50 VINs begin with \"7MM\" (Huntsville, Alabama) and qualify.",
+    "plants": [
+      {
+        "location": "Huntsville, Alabama",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "7",
+        "vinPlantCode11": "N",
+        "notes": "Mazda Toyota Manufacturing USA (MTMUS): all gas and hybrid CX-50 trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-jeep-wrangler",
+    "year": 2026,
+    "make": "Jeep",
+    "model": "Wrangler",
+    "category": "Midsize SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 48200,
+    "typicalLoanUsd": 41000,
+    "vinPrefixHint": "Wrangler VINs start with \"1C4\" and carry \"W\" in the 11th character for Toledo, Ohio.",
+    "plants": [
+      {
+        "location": "Toledo, Ohio",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "W",
+        "notes": "Toledo Assembly Complex: all Wrangler trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-volkswagen-atlas",
+    "year": 2026,
+    "make": "Volkswagen",
+    "model": "Atlas",
+    "category": "Midsize SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 47500,
+    "typicalLoanUsd": 40500,
+    "vinPrefixHint": "Atlas VINs start with \"1V2\" and carry \"C\" at position 11 for Chattanooga, Tennessee.",
+    "plants": [
+      {
+        "location": "Chattanooga, Tennessee",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "1",
+        "vinPlantCode11": "C",
+        "notes": "Volkswagen Chattanooga Assembly Plant: all Atlas & Cross Sport trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-mercedes-benz-gle",
+    "year": 2026,
+    "make": "Mercedes-Benz",
+    "model": "GLE",
+    "category": "Luxury SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 71500,
+    "typicalLoanUsd": 59000,
+    "vinPrefixHint": "Alabama-built Mercedes GLE VINs begin with \"4JG\" and show \"A\" at position 11 (Vance, AL).",
+    "plants": [
+      {
+        "location": "Vance (Tuscaloosa), Alabama",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "4",
+        "vinPlantCode11": "A",
+        "notes": "Mercedes-Benz U.S. International (MBUSI): qualifies on assembly; verify MAGI."
+      }
+    ]
+  },
+  {
+    "slug": "2026-bmw-x3",
+    "year": 2026,
+    "make": "BMW",
+    "model": "X3",
+    "category": "Luxury SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 56500,
+    "typicalLoanUsd": 47500,
+    "vinPrefixHint": "Spartanburg BMW X3 VINs begin with \"5UX\" (verify via NHTSA for specific trims).",
+    "plants": [
+      {
+        "location": "Spartanburg, South Carolina",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "9 / L",
+        "notes": "BMW Group Plant Spartanburg: U.S.-built trims qualify."
+      }
+    ]
+  },
+  {
+    "slug": "2026-rivian-r1s",
+    "year": 2026,
+    "make": "Rivian",
+    "model": "R1S",
+    "category": "Electric SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 82500,
+    "typicalLoanUsd": 68000,
+    "vinPrefixHint": "All Rivian R1S VINs start with \"7PD\" and carry \"N\" in character 11 (Normal, IL).",
+    "plants": [
+      {
+        "location": "Normal, Illinois",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "7",
+        "vinPlantCode11": "N",
+        "notes": "Rivian Normal Manufacturing Plant: all R1S trims qualify on assembly."
+      }
+    ]
+  },
+  {
+    "slug": "2026-lexus-tx",
+    "year": 2026,
+    "make": "Lexus",
+    "model": "TX",
+    "category": "Luxury SUV",
+    "assemblyStatus": "us_only",
+    "avgMsrpUsd": 64500,
+    "typicalLoanUsd": 54000,
+    "vinPrefixHint": "All Lexus TX VINs start with \"5TD\" with 11th code \"S\" (Princeton, Indiana).",
+    "plants": [
+      {
+        "location": "Princeton, Indiana",
+        "country": "United States",
+        "qualifies": true,
+        "vinFirstChars": "5",
+        "vinPlantCode11": "S",
+        "notes": "Toyota Motor Manufacturing Indiana (TMMI): all Lexus TX trims qualify."
+      }
+    ]
+  }
+]
